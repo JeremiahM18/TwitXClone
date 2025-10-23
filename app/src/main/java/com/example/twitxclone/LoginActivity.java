@@ -17,6 +17,20 @@ public class LoginActivity extends AppCompatActivity {
     Button signupButton;
     Button loginButton;
 
+    View.OnClickListener signUpListener = new View.OnClickListener() {
+        @Override
+        public void onClick(View v) {
+            EditText e = findViewById(R.id.user_field);
+            final String uName = e.getText().toString();
+
+            e = findViewById(R.id.pass_field);
+            final String pass = e.getText().toString();
+
+            e = findViewById(R.id.dob_field);
+            final String birth = e.getText().toString();
+
+        }
+    };
     View.OnClickListener loginListener = new View.OnClickListener() {
         @Override
         public void onClick(View v) {
@@ -33,10 +47,13 @@ public class LoginActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
-        setContentView(R.layout.activity_login);
+        //setContentView(R.layout.activity_login);
+        setContentView(R.layout.activity_sign_up);
         signupButton = findViewById(R.id.signup_button);
-        loginButton = findViewById(R.id.login_button);
-        loginButton.setOnClickListener(loginListener);
+        signupButton.setOnClickListener(signUpListener);
+
+        //loginButton = findViewById(R.id.login_button);
+        //loginButton.setOnClickListener(loginListener);
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
