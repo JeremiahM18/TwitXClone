@@ -8,10 +8,10 @@
             <InsightsFilterSettings>
               <option name="connection">
                 <ConnectionSetting>
-                  <option name="appId" value="com.example.twitxclone" />
-                  <option name="mobileSdkAppId" value="1:592103120773:android:83a818a9f34154ae17eeec" />
-                  <option name="projectId" value="twitx-f25" />
-                  <option name="projectNumber" value="592103120773" />
+                  <option name="appId" value="PLACEHOLDER" />
+                  <option name="mobileSdkAppId" value="" />
+                  <option name="projectId" value="" />
+                  <option name="projectNumber" value="" />
                 </ConnectionSetting>
               </option>
               <option name="signal" value="SIGNAL_UNSPECIFIED" />

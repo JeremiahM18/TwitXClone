@@ -1,5 +1,6 @@
 package com.example.twitxclone;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.EditText;
@@ -40,6 +41,9 @@ public class SignUpActivity extends AppCompatActivity {
                 user.setDob(dobText.getText().toString());
                 user.setEmail(usernameText.getText().toString());
                 usersReference.child(uid).setValue(user);
+                Intent intent = new Intent(getApplicationContext(), LoginActivity.class);
+
+                startActivity(intent);
 
             } else {
                 Exception e = task.getException();
